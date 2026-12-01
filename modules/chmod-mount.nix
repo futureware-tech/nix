@@ -93,8 +93,8 @@ in
         Type = "oneshot";
         RemainAfterExit = true;
         ExecStart = [
-          "${pkgs.coreutils}/bin/chown ${fs.rootOwner}:${fs.rootGroup} ${lib.escapeShellArg m}"
-          "${pkgs.coreutils}/bin/chmod ${fs.rootMode} ${lib.escapeShellArg m}"
+          "${pkgs.coreutils}/bin/chown -c ${fs.rootOwner}:${fs.rootGroup} ${lib.escapeShellArg m}"
+          "${pkgs.coreutils}/bin/chmod -c ${fs.rootMode} ${lib.escapeShellArg m}"
         ];
       };
     }
