@@ -38,6 +38,7 @@
         smart = import ./modules/smart.nix;
         systemd = import ./modules/systemd.nix;
         boot = import ./modules/boot.nix;
+        chmod-mount = import ./modules/chmod-mount.nix;
         zfs = import ./modules/zfs.nix;
         tpm = import ./modules/tpm.nix;
         telegraf = import ./modules/telegraf.nix;
